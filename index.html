@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="uz" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Yusuf - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .header-container { display: flex; flex-direction: column; align-items: center; gap: 15px; }
+        .nav-links { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+        .nav-links a { padding: 10px 24px; background: rgba(0,210,255,0.15); border: 1px solid #00d2ff; color: #fff; text-decoration: none; border-radius: 25px; font-weight: 600; transition: 0.3s; }
+        .nav-links a:hover { background: linear-gradient(90deg, #00d2ff, #3a7bd5); transform: translateY(-3px); }
+        .project-banner { height: 220px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; font-weight: bold; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .banner-1 { background: linear-gradient(135deg, #064e3b, #10b981); }
+        .banner-2 { background: linear-gradient(135deg, #1e1b4b, #3b82f6); }
+        .banner-3 { background: linear-gradient(135deg, #4c0519, #ec4899); }
+        .project-banner .icon { font-size: 55px; margin-bottom: 10px; }
+        .project-banner .title { font-size: 20px; letter-spacing: 1px; }
+        .projects-grid { align-items: start; }
+        details { margin-top: 10px; }
+        summary { list-style: none; cursor: pointer; user-select: none; }
+        summary::-webkit-details-marker { display: none; }
+        .more-text { margin-top: 15px; padding: 15px; background: rgba(0,0,0,0.35); border-radius: 10px; border-left: 3px solid #00d2ff; text-align: left; font-size: 0.92rem; color: #e2e8f0; line-height: 1.6; }
+        .more-text ul { margin-top: 8px; padding-left: 18px; }
+        .more-text li { margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+    <div id="stars"></div><div id="stars2"></div><div id="stars3"></div>
+    <div class="earth"></div>
+
+    <header>
+        <div class="header-container">
+            <h1>Muhammad Yusuf</h1>
+            <p>3 oylik o'qish jarayoni va shaxsiy portfoliyam</p>
+            <nav class="nav-links">
+                <a href="#oilam">Oilam</a>
+                <a href="#guruhdoshlarim">Guruhdoshlarim</a>
+                <a href="#loyihalarim">Loyihalarim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="oilam" class="section">
+            <h2> Mening Oilam</h2>
+            <p class="section-desc">Mening eng yaqin va suyanchig'im bo'lgan oilam a'zolari.</p>
+            <div class="grid-6">
+                <div class="card"><img src="bu mening dadam.jpg" alt="Dadam"><div class="card-content"><h3>Dadam</h3><span>Oila boshlig'i</span></div></div>
+                <div class="card"><img src="photo_2026-11-14_22-22-28.jpg" alt="Onam"><div class="card-content"><h3>Onam</h3><span>Mehribon onajonim</span></div></div>
+                <div class="card"><img src="akam.jpg" alt="Akam"><div class="card-content"><h3>Akam</h3><span>Katta akajonim</span></div></div>
+                <div class="card"><img src="asila opam.jpg" alt="Katta opam"><div class="card-content"><h3>Katta opam</h3><span>Mehribon opajonim</span></div></div>
+                <div class="card"><img src="sabina opam.jpg" alt="Kichkina opam"><div class="card-content"><h3>Kichkina opam</h3><span>Mehribon opajonim</span></div></div>
+                <div class="card"><img src="mening rasmim 2.jpg" alt="O'zim"><div class="card-content"><h3>O'zim</h3><span>Muhammad Yusuf</span></div></div>
+            </div>
+        </section>
+
+        <section id="guruhdoshlarim" class="section">
+            <h2> Mening Guruhdoshlarim</h2>
+            <p class="section-desc">Birgalikda bilim olgan va birga dars qilgan qadrdon guruhdoshlarim.</p>
+            <div class="grid-6">
+                <div class="card"><img src="photo_2026-11-14_17-18-24.jpg" alt="olim"><div class="card-content"><h3>Guruhdosh 1</h3></div></div>
+                <div class="card"><img src="photo_2026-11-14_17-17-59.jpg" alt="kozim"><div class="card-content"><h3>Guruhdosh 2</h3></div></div>
+                <div class="card"><img src="photo_2026-11-14_10-32-28.jpg" alt="ibrohm"><div class="card-content"><h3>Guruhdosh 3</h3></div></div>
+                <div class="card"><img src="humoyn.jpg" alt="humoyn"><div class="card-content"><h3>Guruhdosh 4</h3></div></div>
+                <div class="card"><img src="photo_2026-11-14_17-18-11.jpg" alt="mustafo"><div class="card-content"><h3>Guruhdosh 5</h3></div></div>
+                <div class="card"><img src="photo_2026-11-14_10-18-58.jpg" alt="asilbek"><div class="card-content"><h3>Guruhdosh 6</h3></div></div>
+            </div>
+        </section>
+
+        <section id="loyihalarim" class="section">
+            <h2> Mening Loyihalarim</h2>
+            <p class="section-desc">Kurs davomida noldan yaratgan amaliy loyihalarim.</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-banner banner-1"><div class="icon">⚽</div><div class="title">FUTBOL LOYIHASI</div></div>
+                    <div class="card-content">
+                        <h3>1-Loyiha: Futbolga qiziqishim</h3>
+                        <p>Darsdan keyin do'stlar bilan to'p tepish va sevimli o'yinchilarim haqida.</p>
+                        <details>
+                            <summary class="project-btn">Ko'rish</summary>
+                            <div class="more-text">
+                                <p>Yoshligimdan futbolga juda qiziqaman. Darslar tugagandan keyin ko'chada yoki maydonda o'rtoqlarim bilan to'p tepmasam bo'lmaydi. Kechqurunlari esa muhim o'yinlarni qoldirmay ko'rib boraman.</p>
+                                <ul>
+                                    <li><strong>Krishtianu Ronaldu</strong> — o'z ustida tinmay ishlashi menga yoqadi.</li>
+                                    <li><strong>Lionel Messi</strong> — to'p bilan qiladigan harakatlari boshqacha.</li>
+                                    <li><strong>Eldor Shomurodov</strong> — terma jamoamiz sardori.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-banner banner-2"><div class="icon">💻</div><div class="title">DASTURLASH OLAMI</div></div>
+                    <div class="card-content">
+                        <h3>2-Loyiha: Dasturlashni o'rganish</h3>
+                        <p>3 oy ichida qanday qilib kod yozishga qiziqib qolganim haqida.</p>
+                        <details>
+                            <summary class="project-btn">Ko'rish</summary>
+                            <div class="more-text">
+                                <p>Oldin saytlar qanday ishlashini bilmasdim. Mana 3 oydan beri kursga qatnab, HTML va CSS ni o'rgandim. O'z qo'lim bilan yozgan kodlarim ekranda chiroyli sahifaga aylanishini ko'rish juda qiziq ekan.</p>
+                                <ul>
+                                    <li><strong>Hozirgi maqsadim:</strong> sayt yasashni yaxshilab o'rganish.</li>
+                                    <li><strong>Keyingi rejam:</strong> JavaScript ni o'rganib, jonli funksiyalar qo'shish.</li>
+                                    <li><strong>Orzuyim:</strong> kelajakda o'z o'yinlarim va dasturlarimni yaratish.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-banner banner-3"><div class="icon">🎬</div><div class="title">KINO VA MUSIQA</div></div>
+                    <div class="card-content">
+                        <h3>3-Loyiha: Bo'sh vaqtim</h3>
+                        <p>Dam olish kunlari nimalar bilan band bo'lishim haqida qisqacha.</p>
+                        <details>
+                            <summary class="project-btn">Ko'rish</summary>
+                            <div class="more-text">
+                                <p>Kompyuterda kod yozib charchaganimda yoki dam olish kunlari o'zimga yoqqan narsalar bilan shug'ullanaman:</p>
+                                <ul>
+                                    <li><strong>Kino ko'rish:</strong> kosmos va kelajak haqidagi kinolar juda yoqadi.</li>
+                                    <li><strong>Musiqa:</strong> dars qilayotganda sokin musiqalar eshitaman.</li>
+                                    <li><strong>Sayr qilish:</strong> oilam va do'stlarim bilan yangi joylarga borish yoqadi.</li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 | Muhammad Yusuf Portfoliyasi</p></footer>
+</body>
+</html>
